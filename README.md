@@ -4,7 +4,7 @@ Static legal and support pages for **Puzzle Garden**, translated into every loca
 
 ## Locales
 
-English is served from the site root. Localized pages use locale directories matching the app's supported locale identifiers: `es`, `fr`, `de`, `pt-BR`, `ru`, `zh-Hans`, `ja`, `ko`, `hi`, `tr`, and `pl`.
+English is served from the site root. Localized pages use locale directories matching the app's supported locale identifiers: `es`, `fr`, `de`, `pt-BR`, `ru`, `be`, `zh-Hans`, `ja`, `ko`, `hi`, `tr`, and `pl`.
 
 ## Pages
 
