@@ -55,24 +55,15 @@ main {
 .brand strong { display: block; font-size: 1.2rem; }
 .brand span { color: var(--muted); font-size: 0.92rem; }
 
-.locale-selector { flex: 0 0 auto; }
-.locale-selector select {
-  width: 180px;
-  max-width: 100%;
-  padding: 9px 12px;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  background: var(--accent-soft);
-  color: var(--text);
-  font: inherit;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.locale-selector select:focus-visible {
-  outline: 3px solid color-mix(in srgb, var(--accent) 35%, transparent);
-  outline-offset: 2px;
-}
+/* Shared, script-free language navigation on every page. */
+.site-header { position: relative; z-index: 2; flex-wrap: wrap; }
+.language-switcher { position: relative; flex: 0 0 auto; margin-inline-start: auto; font-size: .85rem; max-width: 100%; }
+.language-switcher summary { padding: 10px 12px; min-height: 44px; border: 1px solid var(--border); border-radius: 12px; cursor: pointer; background: var(--accent-soft); overflow-wrap: anywhere; }
+.language-switcher nav { position: absolute; inset-inline-end: 0; top: calc(100% + 6px); z-index: 10; background: var(--surface); border: 1px solid var(--border); box-shadow: 0 12px 30px var(--shadow); border-radius: 14px; padding: 12px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; width: min(300px, calc(100vw - 68px)); max-height: 65vh; max-height: 65dvh; overflow-y: auto; }
+.language-switcher nav a { padding: 8px; border-radius: 8px; text-decoration: none; min-height: 44px; overflow-wrap: anywhere; }
+.language-switcher nav a:hover, .language-switcher nav a[aria-current] { background: var(--accent-soft); }
+.language-switcher nav a[aria-current] { font-weight: 750; }
+.language-switcher :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 
 main { padding: clamp(24px, 5vw, 52px); }
 h1, h2 { line-height: 1.25; }
@@ -112,8 +103,11 @@ footer {
   .page { width: min(calc(100% - 20px), 860px); margin-top: 10px; }
   .site-header { align-items: flex-start; flex-wrap: wrap; border-radius: 18px; }
   .app-icon { width: 56px; height: 56px; border-radius: 13px; }
-  .locale-selector { width: 100%; }
-  .locale-selector select { width: 100%; }
+  .language-switcher { margin-inline-start: auto; }
   main { border-radius: 18px; }
   h1 { font-size: 1.85rem; }
+}
+
+@media (max-width: 700px) {
+  .language-switcher { flex-basis: 100%; margin-inline-start: 0; }
 }
