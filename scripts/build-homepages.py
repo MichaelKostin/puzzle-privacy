@@ -103,6 +103,7 @@ for locale, d in data.items():
 </main>
 <footer><p>© 2026 Mikhail Kostin · Puzzle Garden</p><nav class="legal-links">{' '.join(legal)} <a href="mailto:support@kostin.app">support@kostin.app</a></nav></footer>
 </div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "15ba43d4ea604ecfaee5a3f79310fc9f"}}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
 ''')
